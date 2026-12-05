@@ -16,7 +16,7 @@
 <section class="card"><b>Important limits</b><p class="info">This version requests normal forex candles from Twelve Data and calculates EMA 20, EMA 50, CCI 30 and ADX 14 in this page. Data availability and update frequency depend on the provider plan and quota.</p><p class="info">This is not connected to Pocket Option and cannot read its OTC prices. OTC needs a legitimate feed matching Pocket Option's own OTC quotes. No signal guarantees profit. Test on demo only.</p></section>
 <div class="muted" style="text-align:center;padding:10px">Prototype • Normal FX feed only</div>
 </main>
-<script>
+<script>9106151481:AAG6viwHrvAugX3dnlAN-PRDiT-z39peqmk
 const keyBox=document.getElementById('key');
 try{keyBox.value=localStorage.getItem('td_api_key')||''}catch(e){}
 function saveKey(){const k=keyBox.value.trim();if(!k){alert('Paste your API key first.');return}try{localStorage.setItem('td_api_key',k);alert('Saved on this device.')}catch(e){alert('Could not save. You can still use the key for this session.')}}
